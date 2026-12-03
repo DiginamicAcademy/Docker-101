@@ -6,14 +6,14 @@
 |---|---|
 | Intitulé | Docker 101 |
 | Durée | 0,5 jour, soit 3 h 30 |
-| Version du cours | v1.1.0 |
+| Version du cours | v1.1.1 |
 | Dépôt du cours | <https://github.com/DiginamicAcademy/Docker-101> |
 | Titres RNCP visés | TP Concepteur développeur d'applications (RNCP37873, niveau 6) ; TP Développeur web et web mobile (RNCP37674, niveau 5) ; Expert en informatique et systèmes d'information (RNCP40573, niveau 7) |
 | Blocs optionnels déclarés | Aucun |
 
 ## 2. Public visé
 
-Le module s'adresse aux apprenants inscrits à l'un des trois titres professionnels déclarés ci-dessus. Il constitue une introduction commune aux trois parcours : aucun bloc optionnel n'est visé en particulier, et aucune connaissance préalable de Docker n'est nécessaire.
+Le module s'adresse aux apprenants inscrits à l'un des trois titres professionnels déclarés ci-dessus. Il constitue une introduction commune aux trois parcours : aucun bloc optionnel n'est déclaré comme visé en particulier, et aucune connaissance préalable de Docker n'est nécessaire.
 
 ## 3. Prérequis
 
@@ -39,6 +39,7 @@ Les compétences ci-dessous sont celles que le cours travaille effectivement ; e
 |---|---|---|
 | RNCP37873 | bc01 — Développer une application sécurisée | Installer et configurer son environnement de travail en fonction du projet |
 | RNCP37873 | bc03 — Préparer le déploiement d'une application sécurisée | Préparer et documenter le déploiement d'une application<br>Contribuer à la mise en production dans une démarche DevOps |
+| RNCP37674 | bc01 — Développer la partie front-end d'une application web ou web mobile sécurisée | Installer et configurer son environnement de travail en fonction du projet web ou web mobile |
 | RNCP37674 | bc02 — Développer la partie back-end d'une application web ou web mobile sécurisée | Documenter le déploiement d'une application dynamique web ou web mobile |
 | RNCP40573 | bc06 — (Option) Concevoir et déployer des infrastructures DevOps automatisées | Orchestrer des environnements conteneurisés… (bloc optionnel non déclaré) |
 
@@ -63,7 +64,7 @@ La demi-journée suit l'ordre des six chapitres du support. Chaque séquence ré
 
 - Alternance d'apports courts, de démonstrations et de pratique individuelle sur la machine de l'apprenant.
 - Progression par couches : chaque chapitre réutilise les artefacts du précédent (conteneur `exo`, image `mon-site`, volume `pgdata`, réseau `appnet`, projet Compose).
-- Exercices guidés avec correction détaillée aux chapitres 03, 04 et 06 ; questions de vérification des acquis aux chapitres 01, 03 et 05.
+- Exercices guidés avec correction détaillée aux chapitres 03, 04 et 06 ; questions de vérification des acquis aux chapitres 01 et 05.
 - Support écrit (sommaire, six chapitres et aide-mémoire) et diaporama au format Marp ; le dossier `demo/` fournit les fichiers de référence.
 
 ## 7. Moyens
@@ -80,7 +81,7 @@ La demi-journée suit l'ordre des six chapitres du support. Chaque séquence ré
 L'évaluation est formative et intégrée au déroulement de la séance :
 
 - vérification de l'installation au chapitre 02 : les quatre commandes `docker version`, `docker info`, `docker compose version` et `docker run --rm hello-world` doivent répondre sans erreur ;
-- questions de vérification des acquis, avec réponses, aux chapitres 01, 03 et 05 ;
+- questions de vérification des acquis, avec réponses, aux chapitres 01 et 05 ;
 - exercices pratiques avec correction aux chapitres 03, 04 et 06 : cycle de vie d'un conteneur nginx, construction de deux versions d'image, pilotage de l'application Compose et vérification de la persistance des données.
 
 Aucun document d'évaluation certificative n'est associé à cette version du cours.
@@ -103,4 +104,4 @@ Aucun document d'évaluation certificative n'est associé à cette version du co
 
 ## 11. Mise à jour
 
-Documents générés le 3 décembre 2026 à partir de la version v1.1.0 du cours Docker 101 (dépôt <https://github.com/DiginamicAcademy/Docker-101>). Les compétences RNCP citées proviennent des fiches France Compétences référencées dans `RNCP.yaml` ; en cas d'évolution, la fiche France Compétences fait foi.
+Documents générés le 3 décembre 2026 à partir de la version v1.1.1 du cours Docker 101 (dépôt <https://github.com/DiginamicAcademy/Docker-101>). Les compétences RNCP citées proviennent des fiches France Compétences référencées dans `RNCP.yaml` ; en cas d'évolution, la fiche France Compétences fait foi.
